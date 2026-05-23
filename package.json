@@ -1,0 +1,18 @@
+{
+  "name": "hobi-scrapers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Microservicio aislado que extrae beneficios bancarios públicos y actualiza las tablas maestras de Hobi en Supabase.",
+  "scripts": {
+    "scrape": "node src/run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.106.1",
+    "puppeteer": "^23.0.0",
+    "ws": "^8.18.0"
+  }
+}
